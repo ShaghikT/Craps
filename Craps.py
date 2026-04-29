@@ -19,7 +19,7 @@ def play_game():
 
     # First roll
     if total in WIN_SUMS:
-        print("You win!")
+        print("You made the point! You win!")
         return
     elif total in LOSE_SUMS:
         print("Craps! You lose!")
@@ -32,10 +32,10 @@ def play_game():
         total = roll_dice()
 
         if total == goal:
-            print("You win!")
+            print("You made the point! You win!")
             return
         elif total == 7:
-            print("You lose!")
+            print("Seven out! You lose!")
             return
 
 
