@@ -13,7 +13,7 @@ def roll_dice():
 
 
 def play_game():
-    print("\n--- New Game ---")
+    print("\n -New Game- ")
 
     total = roll_dice()
 
